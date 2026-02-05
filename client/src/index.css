@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: 79 70 229; /* indigo-600 */
+    --color-primary-light: 99 102 241; /* indigo-500 */
+    --color-primary-dark: 67 56 202; /* indigo-700 */
+  }
+
+  :root[data-theme="emerald"] {
+    --color-primary: 5 150 105; /* emerald-600 */
+    --color-primary-light: 16 185 129; /* emerald-500 */
+    --color-primary-dark: 4 120 87; /* emerald-700 */
+  }
+
+  :root[data-theme="rose"] {
+    --color-primary: 225 29 72; /* rose-600 */
+    --color-primary-light: 244 63 94; /* rose-500 */
+    --color-primary-dark: 190 18 60; /* rose-700 */
+  }
+
+  :root[data-theme="amber"] {
+    --color-primary: 217 119 6; /* amber-600 */
+    --color-primary-light: 245 158 11; /* amber-500 */
+    --color-primary-dark: 180 83 9; /* amber-700 */
+  }
+
+  :root[data-theme="violet"] {
+    --color-primary: 124 58 237; /* violet-600 */
+    --color-primary-light: 139 92 246; /* violet-500 */
+    --color-primary-dark: 109 40 217; /* violet-700 */
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-200;
+  }
+}
